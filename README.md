@@ -1,4 +1,20 @@
+<div align="center">
+
+<a href="https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-test-python">
+    <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_white_rus.svg">
+        <img src="https://raw.githubusercontent.com/Hexlet/brand-assets/master/images/svg/hexlet_wordmark_primary_rus.svg" alt="Хекслет" height="64">
+    </picture>
+</a>
+
 # hexlet-test
+
+[![Tests](https://github.com/hexlet-components/hexlet-test-python/actions/workflows/test.yml/badge.svg)](https://github.com/hexlet-components/hexlet-test-python/actions/workflows/test.yml)
+[![Check](https://github.com/hexlet-components/hexlet-test-python/actions/workflows/check.yml/badge.svg)](https://github.com/hexlet-components/hexlet-test-python/actions/workflows/check.yml)
+
+</div>
+
+Проект создаёт и поддерживает команда [Хекслета](https://hexlet.io/?utm_source=github&utm_medium=link&utm_campaign=hexlet-test-python), образовательного проекта.
 
 Pytest-утилита для тестирования упражнений на Hexlet. Предоставляет функцию `expect_output`, которая запускает решение студента и проверяет его вывод в stdout.
 
